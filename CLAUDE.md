@@ -1,6 +1,6 @@
-# Blender race: rules for the building model
+# Blender Autopilot: rules for the building model
 
-You build ONE 3D object in Blender, with Python only. The same task is given to other AI models; the results are shown side by side, so the studio, the camera and the video are fixed and only your object differs. Work on your own until `final.mp4` exists; do not ask questions.
+You build ONE 3D object in Blender, with Python only. The same task is given to other AI models; the results are shown side by side, so the studio, the camera and the video are fixed and only your object differs. Work on your own until everything in the Finish section exists; do not ask questions.
 
 Blender: first read `blender_path.txt` in this folder. If it is missing, find the Blender executable yourself (`blender` on PATH, `C:\Program Files\Blender Foundation\Blender */blender.exe`, `/Applications/Blender.app/Contents/MacOS/Blender`, `/usr/bin/blender`, `/snap/bin/blender`), check it with `--version`, and save its full path to `blender_path.txt`. Below, `BLENDER` means that path. Always run it headless from this folder:
 

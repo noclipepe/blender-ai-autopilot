@@ -1,4 +1,4 @@
-"""Fixed studio for the blender-race comparison videos.  DO NOT EDIT.
+"""Fixed studio for Blender Autopilot videos.  DO NOT EDIT.
 
 Every model gets exactly the same camera, lights, floor, render settings and
 video timing, so that only the object differs between two videos.
