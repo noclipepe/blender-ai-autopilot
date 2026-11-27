@@ -1,0 +1,10 @@
+build.py
+steps/
+turntable/
+*.mp4
+*.blend
+*.blend1
+report.txt
+runs.log
+blender_path.txt
+__pycache__/
